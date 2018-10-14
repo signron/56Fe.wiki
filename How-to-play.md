@@ -1,4 +1,4 @@
-#How to play?
+## How to play?
 
 Use your arrow keys to move the tiles. When two tiles with can be fused they fuse! Some of the tiles will decay after a few steps too.
 
