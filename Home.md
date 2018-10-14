@@ -10,6 +10,6 @@ This is a chemistry game which is like 2048. This is also a template of 2048 gam
 
 # Catalogue:
 
-- [How to play]()
+- [How to play](https://github.com/signron/56Fe/wiki/How-to-play)
 
 - [How to make a contribution]()
